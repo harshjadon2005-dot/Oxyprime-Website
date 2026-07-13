@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Oxyprime">
+  <rect width="64" height="64" rx="12" fill="#0b63ce"/>
+  <path d="M32 10c8.1 6.1 15 14 15 24.2C47 43 40.3 50 32 50s-15-7-15-15.8C17 24 23.9 16.1 32 10Z" fill="#ffffff"/>
+  <path d="M25 34h14M32 27v14" stroke="#05b8d8" stroke-width="5" stroke-linecap="round"/>
+</svg>
